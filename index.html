@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mist Goat | FiveM Systems Developer</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <link rel="canonical" href="https://mist145.github.io/">
+
+  <meta name="description" content="Mist Goat — FiveM Systems Developer. Lua Architect. Production-ready resources for real servers.">
+  <meta name="keywords" content="FiveM, Lua, ESX, QBCore, ox_lib, ox_target, developer, MIST145">
+  <meta name="author" content="Mist Goat">
+  <meta name="theme-color" content="#007BFF">
+
+  <!-- Discord / OG Embed -->
+  <meta property="og:title" content="Mist Goat | FiveM Systems Developer">
+  <meta property="og:description" content="I don't ship scripts. I ship systems that survive scale.">
+  <meta property="og:url" content="https://mist145.github.io/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/MIST145/GitHub_Uploader/main/animation-logos.gif">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- SCAN LINE OVERLAY -->
+  <div id="scanlines"></div>
+
+  <!-- GRID OVERLAY -->
+  <div id="grid-overlay"></div>
+
+  <!-- CANVAS FOR PARTICLES -->
+  <canvas id="particles"></canvas>
+
+  <!-- METEOR RAIN -->
+  <div id="stars-container"></div>
+
+  <!-- COPY TOAST -->
+  <div id="copy-toast"></div>
+
+  <!-- NAV -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/#home"><span>HOME</span></a></li>
+        <li><a href="/#about"><span>ABOUT</span></a></li>
+        <li><a href="/#stack"><span>STACK</span></a></li>
+        <li><a href="/#builds"><span>BUILDS</span></a></li>
+        <li><a href="/#contact"><span>CONTACT</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== HOME ==================== -->
+    <section id="home">
+      <div class="hero-container">
+
+        <!-- GLITCH TITLE -->
+        <div class="glitch-wrapper">
+          <h1 class="glitch" data-text="MIST GOAT">MIST GOAT</h1>
+        </div>
+
+        <!-- HERO GIF -->
+        <div class="hero-gif-wrap">
+          <div class="hex-frame">
+            <img src="https://r2.fivemanage.com/8tVreTFs36Elpyar8ztbo/mist_intro.gif" alt="Mist Goat Intro" class="hero-gif">
+          </div>
+        </div>
+
+        <!-- TYPING BANNER -->
+        <div class="typing-banner">
+          <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&duration=2600&pause=700&color=007BFF&center=true&vCenter=true&width=800&lines=FiveM+Systems+Developer;Lua+Client+%26+Server+Engineer;ox_lib+%7C+ox_target+%7C+ESX-Legacy;High-Performance+Production+Resources" alt="Typing Banner">
+        </div>
+
+        <!-- TAGLINE -->
+        <div class="hero-tagline">
+          <p class="tagline-main">I don't ship scripts.</p>
+          <p class="tagline-accent">I ship <span class="accent">systems that survive scale</span>.</p>
+        </div>
+
+        <!-- CTA BUTTONS -->
+        <div class="hero-buttons">
+          <a href="https://github.com/MIST145" target="_blank" class="btn-primary">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="/#about" class="btn-outline">
+            <i class="fas fa-terminal"></i> About Me
+          </a>
+          <a href="/#contact" class="btn-outline">
+            <i class="fab fa-discord"></i> Discord
+          </a>
+        </div>
+
+        <!-- BADGE ROW -->
+        <div class="badge-row">
+          <img src="https://img.shields.io/github/followers/MIST145?style=for-the-badge&color=007bff&labelColor=0a0d14" alt="Followers">
+          <img src="https://img.shields.io/github/stars/MIST145?style=for-the-badge&color=007bff&labelColor=0a0d14" alt="Stars">
+          <img src="https://img.shields.io/badge/FiveM-Systems_Developer-007bff?style=for-the-badge&labelColor=0a0d14" alt="Badge">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about">
+      <div class="section-header">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">WHO IS MIST GOAT</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- LEFT: GIF -->
+        <div class="about-media">
+          <div class="media-frame">
+            <img src="https://raw.githubusercontent.com/MIST145/GitHub_Uploader/main/animation-logos.gif" alt="Mist Logo Animation">
+          </div>
+          <div class="status-bar">
+            <span class="status-dot"></span>
+            <span class="share-tech">SYSTEM ONLINE</span>
+          </div>
+        </div>
+
+        <!-- RIGHT: INFO -->
+        <div class="about-info">
+          <div class="info-card">
+            <div class="info-row"><i class="fas fa-code accent"></i><span>FiveM <strong>systems developer</strong>, not a script reseller</span></div>
+            <div class="info-row"><i class="fas fa-microchip accent"></i><span>Lua Client &amp; Server — clean, modular, optimized</span></div>
+            <div class="info-row"><i class="fas fa-cogs accent"></i><span>ox_lib · ox_target · ESX-Legacy · QBCore</span></div>
+            <div class="info-row"><i class="fas fa-tachometer-alt accent"></i><span>Obsessed with <strong>performance, UX and realism</strong></span></div>
+            <div class="info-row"><i class="fas fa-server accent"></i><span>Builds <strong>production-ready systems</strong> for real servers</span></div>
+          </div>
+
+          <div class="quote-block">
+            <div class="quote-bar"></div>
+            <p>"I don't ship scripts.<br>I ship <span class="accent">systems that survive scale</span>."</p>
+            <span class="share-tech quote-author">— Mist Goat</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GITHUB STATS -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <img src="https://github-readme-stats.vercel.app/api?username=MIST145&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a0d14&title_color=007BFF&icon_color=007BFF&text_color=c0c8e0&ring_color=007BFF" alt="GitHub Stats">
+        </div>
+        <div class="stat-card">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=MIST145&theme=tokyonight&hide_border=true&background=0a0d14&ring=007BFF&fire=007BFF&currStreakLabel=007BFF&sideLabels=c0c8e0&dates=798091" alt="Streak Stats">
+        </div>
+        <div class="stat-card">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIST145&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a0d14&title_color=007BFF&text_color=c0c8e0" alt="Top Languages">
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECH STACK ==================== -->
+    <section id="stack">
+      <div class="section-header">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">TECH STACK</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="stack-grid">
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/FiveM-EA1E63?style=for-the-badge" alt="FiveM">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript" alt="JavaScript">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/HTML5-323330?style=for-the-badge&logo=html5" alt="HTML5">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/CSS3-323330?style=for-the-badge&logo=css3" alt="CSS3">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/ESX--Legacy-007BFF?style=for-the-badge" alt="ESX-Legacy">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/ox__lib-007BFF?style=for-the-badge" alt="ox_lib">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/ox__target-007BFF?style=for-the-badge" alt="ox_target">
+          <div class="tech-glow"></div>
+        </div>
+        <div class="tech-card">
+          <img src="https://img.shields.io/badge/oxmysql-007BFF?style=for-the-badge" alt="oxmysql">
+          <div class="tech-glow"></div>
+        </div>
+      </div>
+
+      <!-- TERMINAL BLOCK -->
+      <div class="terminal-block">
+        <div class="terminal-header">
+          <div class="terminal-dot red"></div>
+          <div class="terminal-dot yellow"></div>
+          <div class="terminal-dot green"></div>
+          <span class="terminal-title share-tech">mist_goat@fivem ~ bash</span>
+        </div>
+        <div class="terminal-body share-tech">
+          <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+          <div class="t-line t-out">mist_goat — FiveM Systems Developer</div>
+          <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat skills.lua</span></div>
+          <div class="t-line t-out"><span class="t-key">specialization</span> = <span class="t-str">"ESX-Legacy · ox_lib · ox_target · oxmysql"</span></div>
+          <div class="t-line t-out"><span class="t-key">approach</span>     = <span class="t-str">"Performance-first, modular, production-ready"</span></div>
+          <div class="t-line t-out"><span class="t-key">frameworks</span>   = <span class="t-str">{ "ESX-Legacy", "QBCore", "vrP" }</span></div>
+          <div class="t-line t-out"><span class="t-key">systems</span>      = <span class="t-str">"Client · Server · NUI · SQL"</span></div>
+          <div class="t-line"><span class="t-prompt">$</span> <span class="t-cursor">█</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BUILDS ==================== -->
+    <section id="builds">
+      <div class="section-header">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">WHAT MIST GOAT BUILDS</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="builds-intro">
+        <img src="https://raw.githubusercontent.com/MIST145/GitHub_Uploader/main/mist_gta.gif" alt="GTA GIF" class="builds-gif">
+        <p class="builds-label share-tech">These repositories contain <strong class="accent">real server-ready code</strong>.</p>
+      </div>
+
+      <div class="builds-grid">
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-cogs"></i></div>
+          <h3>Advanced FiveM Architectures</h3>
+          <p>Full gameplay systems built for real servers — not demos. Modular, documented, optimized.</p>
+        </div>
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-code"></i></div>
+          <h3>Lua Client &amp; Server</h3>
+          <p>Clean threaded Lua with event-driven patterns. Zero unnecessary loops. Performance-first always.</p>
+        </div>
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-crosshairs"></i></div>
+          <h3>ox_target / ox_lib Mechanics</h3>
+          <p>Interaction-driven gameplay using the ox ecosystem — with custom extensions and wizard tools.</p>
+        </div>
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-exchange-alt"></i></div>
+          <h3>Framework Conversions</h3>
+          <p>QBCore → ESX-Legacy, vrP → ESX-Legacy migrations with full feature parity and audit reports.</p>
+        </div>
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-window-maximize"></i></div>
+          <h3>NUI Systems</h3>
+          <p>HTML/CSS/JS UIs integrated with FiveM's CEF layer. Event-driven, responsive, zero race conditions.</p>
+        </div>
+        <div class="build-card">
+          <div class="build-icon"><i class="fas fa-search-plus"></i></div>
+          <h3>Performance Auditing</h3>
+          <p>Thread profiling, memory leak detection, network event analysis across entire resources.</p>
+        </div>
+      </div>
+
+      <!-- GITHUB ACCOUNTS -->
+      <div class="accounts-grid">
+        <div class="account-card main-account">
+          <div class="account-badge">MAIN · ACTIVE</div>
+          <img src="https://raw.githubusercontent.com/MIST145/GitHub_Uploader/main/intro_codee.gif" alt="Code GIF" class="account-gif">
+          <h3>Mist Goat</h3>
+          <p class="share-tech">MIST145</p>
+          <a href="https://github.com/MIST145" target="_blank" class="btn-primary">
+            <i class="fab fa-github"></i> github.com/MIST145
+          </a>
+        </div>
+        <div class="account-card legacy-account">
+          <div class="account-badge legacy-badge">LEGACY · BACKUP</div>
+          <h3>Mistextreme</h3>
+          <p>Older projects &amp; backups from earlier development.</p>
+          <a href="https://github.com/Mistextreme" target="_blank" class="btn-outline">
+            <i class="fab fa-github"></i> github.com/Mistextreme
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact">
+      <div class="section-header">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">CONTACT</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fab fa-discord"></i></div>
+          <h3>Discord</h3>
+          <div class="discord-info share-tech">
+            <div class="dc-row"><span class="dc-label">Display Name</span><span class="dc-val">🇲 🇮 🇸 🇹</span></div>
+            <div class="dc-row"><span class="dc-label">Nickname</span><span class="dc-val accent">Mist Goat</span></div>
+            <div class="dc-row"><span class="dc-label">Username</span><span class="dc-val">mist_goat</span></div>
+            <div class="dc-row"><span class="dc-label">ID</span><span class="dc-val">749405945242845294</span></div>
+          </div>
+          <button class="btn-primary copy-dc" onclick="copyDiscord()">
+            <i class="fas fa-copy"></i> Copy Username
+          </button>
+          <p class="contact-note">Preferred contact for serious FiveM work and collaborations.</p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon"><i class="fab fa-github"></i></div>
+          <h3>GitHub</h3>
+          <div class="github-links">
+            <a href="https://github.com/MIST145" target="_blank" class="gh-link">
+              <i class="fab fa-github"></i>
+              <span>github.com/<strong>MIST145</strong></span>
+              <i class="fas fa-external-link-alt small-icon"></i>
+            </a>
+            <a href="https://github.com/Mistextreme" target="_blank" class="gh-link">
+              <i class="fab fa-github"></i>
+              <span>github.com/<strong>Mistextreme</strong></span>
+              <i class="fas fa-external-link-alt small-icon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER TAGLINE -->
+      <div class="footer-tagline">
+        <p class="share-tech">
+          <span class="accent">Mist Goat</span> builds systems.<br>
+          <span style="color:#798091;">Others build scripts.</span>
+        </p>
+        <div class="footer-line"></div>
+        <p class="share-tech footer-copy">© 2025 Mist Goat · MIST145 · All Rights Reserved</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
